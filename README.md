@@ -1,0 +1,1 @@
+# mundial-sa2026-wvytm0ga
